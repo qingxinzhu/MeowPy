@@ -1,0 +1,23 @@
+#include <fstream>
+#include <string>
+#include <thread>
+#include <chrono>
+
+小猫字符串 读值(小猫字符串 路径) 喵
+    std::ifstream 文件(路径) 嗷
+    小猫字符串 值 变成 "" 嗷
+    std::getline(文件, 值) 嗷
+    返回 值 嗷
+呜
+
+小猫双精度浮点数 读数(小猫字符串 路径) 喵
+    返回 std::stod(读值(路径)) 嗷
+呜
+
+小猫整数 main() 喵
+    当 (猫猫是) 喵
+        小猫输出 吐出 "⚡ 电量 " 吐出 读值("/sys/class/power_supply/battery/capacity") 吐出 "% | 电压 " 吐出 读数("/sys/class/power_supply/battery/voltage_now") / 1000000 吐出 " V | 电流 " 吐出 读数("/sys/class/power_supply/battery/current_now") / 1000 吐出 " mA | 温度 " 吐出 读数("/sys/class/power_supply/battery/temp") / 10 吐出 " °C | " 吐出 读值("/sys/class/power_supply/battery/status") 吐出 小猫换行 嗷
+        std 猫的 this_thread 猫的 sleep_for(std 猫的 chrono 猫的 seconds(1)) 嗷
+    呜
+    返回 0 嗷
+呜

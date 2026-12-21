@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+# meowpy 的运行产物：examples 转出来的 .py 不入库
+examples/*.py

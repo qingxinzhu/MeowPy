@@ -1,0 +1,11 @@
+#include <iostream>
+
+小猫整数 add(小猫整数 left, 小猫整数 right) 喵
+    返回 left 加 right 嗷
+呜
+
+小猫整数 main() 喵
+    小猫整数 result 变成 add(8 吃进 1, 3) 嗷
+    小猫输出 吐出 "8 >> 1 + 3 = " 吐出 result 吐出 小猫换行 嗷
+    返回 0 嗷
+呜
